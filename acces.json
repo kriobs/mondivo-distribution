@@ -1,0 +1,44 @@
+{
+  "minVersion": 0,
+  "trialHours": 0,
+  "message": "",
+  "devices": {
+    "FBRZ-8BJS": {
+      "name": "Nabs, Fire Stick FSC",
+      "status": "ok"
+    },
+    "25QP-CZ5S": {
+      "name": "Moncef",
+      "status": "ok",
+      "until": "2027-11-28"
+    },
+    "ELH5-4BYA": {
+      "name": "Karim",
+      "status": "ok",
+      "until": "2027-11-28"
+    },
+    "L78H-YYHD": {
+      "name": "Émulateur test (Mac de Nabs)",
+      "status": "ok"
+    },
+    "K2WX-MMNY": {
+      "name": "Moncef2",
+      "status": "ok",
+      "until": "2027-11-30"
+    },
+    "43C8-D7NA": {
+      "name": "Nabs, Fire Stick FSS",
+      "status": "ok"
+    },
+    "H4KH-2AJ3": {
+      "name": "Simo",
+      "status": "ok",
+      "until": "2027-12-01"
+    },
+    "NZHS-33HZ": {
+      "name": "Mous",
+      "status": "ok",
+      "until": "2027-12-01"
+    }
+  }
+}
