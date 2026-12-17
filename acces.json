@@ -39,6 +39,11 @@
       "name": "Mous",
       "status": "ok",
       "until": "2027-12-01"
+    },
+    "YFBP-7XJ5": {
+      "name": "TV Android test",
+      "status": "ok",
+      "until": "2026-12-17"
     }
   }
 }
