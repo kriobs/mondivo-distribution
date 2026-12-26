@@ -1,0 +1,14 @@
+{
+  "package": "com.mondivo.player.direct",
+  "versionCode": 13,
+  "versionName": "1.1.9",
+  "minSdk": 22,
+  "url": "https://github.com/kriobs/mondivo-distribution/releases/download/v1.1.9/mondivo.apk",
+  "size": 7415539,
+  "sha256": "bbf6e72160deb9999302fd473b6b4e61a1104e4e09ad20588a87965dfc670746",
+  "notes": {
+    "fr": "Mise à jour proposée au lancement. Menu des dossiers aux couleurs du thème. L'écran reste allumé pendant l'aperçu vidéo. Enregistrement du profil corrigé.",
+    "en": "Updates are now offered at launch. The folder menu follows your theme. The screen stays on during video previews. Profile saving fixed.",
+    "es": "Las actualizaciones se ofrecen al abrir la app. El menú de carpetas sigue tu tema. La pantalla no se apaga durante la vista previa. Guardado del perfil corregido."
+  }
+}
