@@ -1,14 +1,14 @@
 {
   "package": "com.mondivo.player.direct",
-  "versionCode": 15,
-  "versionName": "1.1.11",
+  "versionCode": 16,
+  "versionName": "1.1.12",
   "minSdk": 22,
-  "url": "https://github.com/kriobs/mondivo-distribution/releases/download/v1.1.11/mondivo.apk",
-  "size": 9812462,
-  "sha256": "5dd1a665a96f5de990a998fab49ac26d81c1f5be2eb4cf69b2d790ba216effd0",
+  "url": "https://github.com/kriobs/mondivo-distribution/releases/download/v1.1.12/mondivo.apk",
+  "size": 9847693,
+  "sha256": "a206c30bc5c57a06eee2a52ad19272c0e98b101ef72aa93f8a0def0f35a3ced2",
   "notes": {
-    "fr": "Mise à jour depuis l'appli réparée sur Android 9 et 10 (dont Fire OS 7). En replay, OK affiche d'abord les infos, puis met en pause ; Retour les masque.",
-    "en": "In-app updates fixed on Android 9 and 10 (including Fire OS 7). In replay, OK first shows the info bar, then pauses; Back hides it.",
-    "es": "Actualización desde la app reparada en Android 9 y 10 (incluido Fire OS 7). En las repeticiones, OK muestra la información y luego pausa; Atrás la oculta."
+    "fr": "Plusieurs listes : chaque liste a son dossier dans Direct, Films et Séries. Nom de la liste dès la connexion. Ajout d'une liste par codes Xtream ou lien M3U.",
+    "en": "Several playlists: each one has its own folder in Live TV, Movies and Series. Name your playlist when you sign in. Add a playlist with Xtream codes or an M3U link.",
+    "es": "Varias listas: cada una tiene su carpeta en Directo, Películas y Series. Nombre de la lista al conectarse. Añade una lista con códigos Xtream o enlace M3U."
   }
 }
